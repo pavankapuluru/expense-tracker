@@ -1,7 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
+import Navbar from "./Components/NavBar";
 import Home from "./pages/Home";
-import Expenses from "./Pages/Expenses";
+import Expenses from "./pages/xpenses";
 import { Container } from "@mui/material";
 
 function App() {
