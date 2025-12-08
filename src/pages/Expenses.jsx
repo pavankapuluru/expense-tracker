@@ -64,7 +64,7 @@ export default function Expenses() {
                   variant="outlined"
                   onClick={() => dispatch(deleteExpense(exp.id))}
                 >
-                  Remove Bro
+                  Remove
                 </Button>
               </CardActions>
             </Card>
